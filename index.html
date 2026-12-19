@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Fresh&amp;Go</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header class="header">
+            <div class="header__container">
+                <nav class="header__nav">
+                    <a href="#" class="header__logo">
+                        <img src="images/logo.svg" alt="Fresh&amp;Go">
+                    </a>
+                    <ul class="header__list">
+                        <li class="header__list-item"><a class="header__list-link active" href="#how">How it works</a></li>
+                        <li class="header__list-item"><a class="header__list-link" href="#cuisines">Cuisines</a></li>
+                        <li class="header__list-item"><a class="header__list-link" href="#save-food">Save food</a></li>
+                        <li class="header__list-item"><a class="header__list-link" href="#restaurants">Restaurants</a></li>
+                        <li class="header__list-item"><a class="header__list-link" href="#partners">Partnership</a></li>
+                        <li class="header__list-item"><a class="header__list-link" href="#reviews">Reviews</a></li>
+                        <li class="header__list-item"><a class="header__list-link" href="#team">Team</a></li>
+                        <li class="header__list-item header__list-item--cta"><a class="header__list-link" href="#download">Get the app</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero__container">
+                <div class="hero__text">
+                    <span class="hero__badge">
+                        <svg class="icon"><use href="images/sprite.svg#i-sprout"></use></svg> Almaty · 120+ restaurants in one app
+                    </span>
+                    <h1 class="hero__heading">Book ahead. <br> <span class="hero__accent"> Eat fresh. </span></h1>
+                    
+                    <p class="hero__paragraph">Fresh&amp;Go brings the city's restaurants together. Reserve a table from home, pre-order so the kitchen starts cooking before you arrive, and pay right in the app - no waiting for the bill.</p>
+
+                    <form class="hero__search" action="#" method="get">
+                        <input 
+                        type="text" 
+                        class="hero__search-input" 
+                        placeholder="Find a restaurant or cuisine..."
+                        aria-label="Find a restaurant or cuisine">
+                        <button type="submit" class="hero__search-btn">Find a table</button>
+                    </form>
+                    <div class="hero__stats">
+                        <div class="hero__stat-item"><span class="hero__stat-num">120+</span> <span class="hero__stat-label">partner restaurants</span></div>
+                        <div class="hero__stat-item"><span class="hero__stat-num">15 min</span> <span class="hero__stat-label">saved per visit</span></div>
+                        <div class="hero__stat-item"><span class="hero__stat-num">-50%</span> <span class="hero__stat-label">on Save food dishes</span></div>
+                    </div>
+                </div>
+                <div class="hero__media">
+                    <img src="images/Herovisual.png" alt="" class="hero__restaurant">
+                </div>
+            </div>
+        </section>
+
+        <section class="how" id="how">
+            <div class="how__container">
+                <span class="how__label">How it works</span>
+                <h2 class="how__title">From your sofa to your table in 4 steps</h2>
+                
+                <div class="how__cards">
+                    <div class="how__card">
+                        <span class="how__card-icon"><svg class="icon"><use href="images/sprite.svg#i-map-pin"></use></svg></span>
+                        <span class="how__card-step">Step 1</span>
+                        <h3 class="how__card-title">Choose a place</h3>
+                        <p class="how__card-text">Browse restaurants by cuisine, rating or distance on the map.</p>
+                    </div>
+                    <div class="how__card">
+                        <span class="how__card-icon"><svg class="icon"><use href="images/sprite.svg#i-calendar-check"></use></svg></span>
+                        <span class="how__card-step">Step 2</span>
+                        <h3 class="how__card-title">Book a table</h3>
+                        <p class="how__card-text">Pick the date, time and number of guests. Confirmation is instant.</p>
+                    </div>
+                    <div class="how__card">
+                        <span class="how__card-icon"><svg class="icon"><use href="images/sprite.svg#i-clipboard-list"></use></svg></span>
+                        <span class="how__card-step">Step 3</span>
+                        <h3 class="how__card-title">Pre-order</h3>
+                        <p class="how__card-text">Order from the menu in advance - the kitchen starts before you arrive.</p>
+                    </div>
+                    <div class="how__card">
+                        <span class="how__card-icon"><svg class="icon"><use href="images/sprite.svg#i-credit-card"></use></svg></span>
+                        <span class="how__card-step">Step 4</span>
+                        <h3 class="how__card-title">Pay in the app</h3>
+                        <p class="how__card-text">Split and pay the bill in one tap. No need to call the waiter.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cuisines" id="cuisines">
+            <div class="cuisines__container">
+                
+                <div class="cuisines__header">
+                    <div class="cuisines__title-box">
+                        <span class="cuisines__badge">CUISINES</span>
+                        <h2 class="cuisines__title">Every taste, one app</h2>
+                    </div>
+                </div>
+                <div class="cuisines__images">
+                    <a class="cuisine-card cat-seafood" href="#">
+                        <img src="images/food/seafood.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-shrimp"></use></svg></span>
+                            <div>
+                                <h3>Seafood</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="cuisine-card cat-asian" href="#">
+                        <img src="images/food/asian.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-soup"></use></svg></span>
+                            <div>
+                                <h3>Asian</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="cuisine-card cat-italian" href="#">
+                        <img src="images/food/italian.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-wheat"></use></svg></span>
+                            <div>
+                                <h3>Italian</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="cuisine-card cat-steakhouse" href="#">
+                        <img src="images/food/steakhouse.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-beef"></use></svg></span>
+                            <div>
+                                <h3>Steakhouse</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="cuisine-card cat-kazakh" href="#">
+                        <img src="images/food/kazakh.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-cooking-pot"></use></svg></span>
+                            <div>
+                                <h3>Kazakh</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="cuisine-card cat-healthy" href="#">
+                        <img src="images/food/healthy.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-salad"></use></svg></span>
+                            <div>
+                                <h3>Healthy</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="cuisine-card cat-pizza" href="#">
+                        <img src="images/food/pizza.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-pizza"></use></svg></span>
+                            <div>
+                                <h3>Pizza</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="cuisine-card cat-fast-food" href="#">
+                        <img src="images/food/fast-food.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-hamburger"></use></svg></span>
+                            <div>
+                                <h3>Fast food</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="cuisine-card cat-vegan" href="#">
+                        <img src="images/food/vegan.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-vegan"></use></svg></span>
+                            <div>
+                                <h3>Vegan</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="cuisine-card cat-coffee" href="#">
+                        <img src="images/food/coffee.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-coffee"></use></svg></span>
+                            <div>
+                                <h3>Coffee</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="cuisine-card cat-desserts" href="#">
+                        <img src="images/food/desserts.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-cake-slice"></use></svg></span>
+                            <div>
+                                <h3>Desserts</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="cuisine-card cat-breakfast" href="#">
+                        <img src="images/food/breakfast.jpg" alt="" width="600" height="440">
+                        <div class="cuisine-card__info">
+                            <span class="cuisine-card__icon"><svg class="icon"><use href="images/sprite.svg#i-egg-fried"></use></svg></span>
+                            <div>
+                                <h3>Breakfast</h3>
+                                <span>1 place</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="save-food" id="save-food">
+            <div class="save-food__container">
+                <div class="save-food__text">
+                    <span class="save-food__discount">Up to -50%</span>
+                    <h2 class="save-food__title">Save food. <br> <span class="save-food__accent">Save money.</span></h2>
+                    <p class="save-food__paragraph">Restaurants list fresh dishes made from products that are close to their best-before date. You get a great meal at up to half price - and less food ends up in the bin.</p>
+                    <ul class="save-food__features-list">
+                        <li class="save-food__features-item">
+                            <span class="save-food__features-icon">
+                                <svg class="icon">
+                                    <use href="images/sprite.svg#i-check"></use>
+                                </svg>
+                            </span> 
+                            <span class="save-food__features-text">Quality checked by the restaurant's chef</span>
+                        </li>
+                        <li class="save-food__features-item">
+                            <span class="save-food__features-icon">
+                                <svg class="icon"><use href="images/sprite.svg#i-check"></use>
+                                </svg>
+                            </span> 
+                            <span class="save-food__features-text">New deals every evening from 18:00</span>
+                        </li>
+                        <li class="save-food__features-item">
+                            <span class="save-food__features-icon">
+                                <svg class="icon">
+                                    <use href="images/sprite.svg#i-check"></use>
+                                </svg>
+                            </span> 
+                            <span class="save-food__features-text">Every order shows how much CO₂ you saved</span>
+                        </li>
+                    </ul>
+                    <div class="save-food__sdg">
+                        <span class="save-food__sdg-num">12</span>
+                        <div class="save-food__sdg-info">
+                            <span class="save-food__sdg-title">UN Sustainable Development Goal 12</span> 
+                            <span class="save-food__sdg-text">Responsible consumption and production</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="save-food__deals">
+                    <div class="deal">
+                        <div class="deal__media">
+                            <img class="deal__img" src="images/food/deal-poke.jpg" alt="Salmon poke bowl" width="640" height="400">
+                            <span class="deal__badge">-50%</span>
+                            <span class="deal__time">until 22:00</span>
+                        </div>
+                        <div class="deal__body">
+                            <h3 class="deal__name">Salmon poke bowl</h3>
+                            <span class="deal__place">Green Bowl</span>
+                            <div class="deal__prices"><span class="deal__price-new">1 950 ₸</span> <span class="deal__price-old">3 900 ₸</span></div>
+                        </div>
+                    </div>
+                    <div class="deal">
+                        <div class="deal__media">
+                            <img class="deal__img" src="images/food/deal-rolls.jpg" alt="Philadelphia roll set" width="640" height="400">
+                            <span class="deal__badge">-45%</span>
+                            <span class="deal__time">until 23:00</span>
+                        </div>
+                        <div class="deal__body">
+                            <h3 class="deal__name">Philadelphia roll set</h3>
+                            <span class="deal__place">Sakura</span>
+                            <div class="deal__prices"><span class="deal__price-new">2 860 ₸</span> <span class="deal__price-old">5 200 ₸</span></div>
+                        </div>
+                    </div>
+                    <div class="deal">
+                        <div class="deal__media">
+                            <img class="deal__img" src="images/food/deal-margherita.jpg" alt="Margherita 30 cm" width="640" height="400">
+                            <span class="deal__badge">-50%</span>
+                            <span class="deal__time">until 21:30</span>
+                        </div>
+                        <div class="deal__body">
+                            <h3 class="deal__name">Margherita 30 cm</h3>
+                            <span class="deal__place">Dough & Fire</span>
+                            <div class="deal__prices"><span class="deal__price-new">1 700 ₸</span> <span class="deal__price-old">3 400 ₸</span></div>
+                        </div>
+                    </div>
+                    <div class="deal">
+                        <div class="deal__media">
+                            <img class="deal__img" src="images/food/deal-croissant.jpg" alt="Croissant + latte" width="640" height="400">
+                            <span class="deal__badge">-40%</span>
+                            <span class="deal__time">until 20:00</span>
+                        </div>
+                        <div class="deal__body">
+                            <h3 class="deal__name">Croissant + latte</h3>
+                            <span class="deal__place">Bean & Leaf</span>
+                            <div class="deal__prices"><span class="deal__price-new">1 320 ₸</span> <span class="deal__price-old">2 200 ₸</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured" id="restaurants">
+            <p class="section-label">POPULAR THIS WEEK</p>
+            <h2 class="section-title">Featured restaurants</h2>
+            <div class="rests">
+                <div class="rest">
+                    <div class="rest-photo">
+                        <img src="images/food/rest-sakura.jpg" alt="Sakura" width="800" height="520">
+                        <span class="rest-tag cat-asian"><svg class="icon"><use href="images/sprite.svg#i-soup"></use></svg>Asian</span>
+                        <button class="rest-like" aria-label="Add Sakura to favourites"><svg class="icon"><use href="images/sprite.svg#i-heart"></use></svg></button>
+                    </div>
+
+                    <div class="rest-body">
+                        <div class="rest-top">
+                            <h3>Sakura</h3>
+                            <span class="rest-rating"><svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>4.9</span>
+                        </div>
+                        <p class="rest-info">
+                            <svg class="icon">
+                                <use href="images/sprite.svg#i-map-pin"></use>
+                            </svg>Abay Ave 52 · ₸₸ · 
+                            <span class="rest-save">
+                                <svg class="icon"><use href="images/sprite.svg#i-sprout"></use></svg>Save food
+                            </span>
+                            </p>
+                        <button class="rest-btn">Book a table</button>
+                    </div>
+                </div>
+
+                <div class="rest">
+                    <div class="rest-photo">
+                        <img src="images/food/rest-butchers.jpg" alt="The Butcher's" width="800" height="520">
+                        <span class="rest-tag cat-steakhouse">
+                            <svg class="icon"><use href="images/sprite.svg#i-beef"></use></svg>Steakhouse
+                        </span>
+                        <button class="rest-like" aria-label="Add The Butcher's to favourites">
+                            <svg class="icon"><use href="images/sprite.svg#i-heart"></use></svg>
+                        </button>
+                    </div>
+                    <div class="rest-body">
+                        <div class="rest-top">
+                            <h3>The Butcher's</h3>
+                            <span class="rest-rating">
+                                <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>4.9
+                            </span>
+                        </div>
+                        <p class="rest-info"><svg class="icon"><use href="images/sprite.svg#i-map-pin"></use></svg>Rozybakiev St 247 · ₸₸₸</p>
+                        <button class="rest-btn">Book a table</button>
+                    </div>
+                </div>
+                <div class="rest">
+                    <div class="rest-photo">
+                        <img src="images/food/rest-pasta.jpg" alt="Pasta La Vista" width="800" height="520">
+                        <span class="rest-tag cat-italian">
+                            <svg class="icon"><use href="images/sprite.svg#i-wheat"></use></svg>Italian
+                        </span>
+                        <button class="rest-like" aria-label="Add Pasta La Vista to favourites">
+                            <svg class="icon"><use href="images/sprite.svg#i-heart"></use></svg>
+                        </button>
+                    </div>
+                    <div class="rest-body">
+                        <div class="rest-top">
+                            <h3>Pasta La Vista</h3>
+                            <span class="rest-rating">
+                                <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>4.8
+                            </span>
+                        </div>
+                        <p class="rest-info"><svg class="icon"><use href="images/sprite.svg#i-map-pin"></use></svg>Dostyk Ave 43 · ₸₸</p>
+                        <button class="rest-btn">Book a table</button>
+                    </div>
+                </div>
+                <div class="rest">
+                    <div class="rest-photo">
+                        <img src="images/food/rest-dough-fire.jpg" alt="Dough &amp; Fire" width="800" height="520">
+                        <span class="rest-tag cat-pizza">
+                            <svg class="icon"><use href="images/sprite.svg#i-pizza"></use></svg>Pizza
+                        </span>
+                        <button class="rest-like" aria-label="Add Dough &amp; Fire to favourites">
+                            <svg class="icon"><use href="images/sprite.svg#i-heart"></use></svg>
+                        </button>
+                    </div>
+                    <div class="rest-body">
+                        <div class="rest-top">
+                            <h3>Dough &amp; Fire</h3>
+                            <span class="rest-rating">
+                                <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>4.8
+                            </span>
+                        </div>
+                        <p class="rest-info"><svg class="icon"><use href="images/sprite.svg#i-map-pin"></use></svg>Kunaev St 21 · ₸₸ · 
+                            <span class="rest-save">
+                                <svg class="icon"><use href="images/sprite.svg#i-sprout"></use></svg>Save food
+                            </span>
+                        </p>
+                        <button class="rest-btn">Book a table</button>
+                    </div>
+                </div>
+                <div class="rest">
+                    <div class="rest-photo">
+                        <img src="images/food/rest-sweet-spot.jpg" alt="Sweet Spot" width="800" height="520">
+                        <span class="rest-tag cat-desserts"><svg class="icon"><use href="images/sprite.svg#i-cake-slice"></use></svg>Desserts</span>
+                        <button class="rest-like" aria-label="Add Sweet Spot to favourites"><svg class="icon"><use href="images/sprite.svg#i-heart"></use></svg></button>
+                    </div>
+                    <div class="rest-body">
+                        <div class="rest-top">
+                            <h3>Sweet Spot</h3>
+                            <span class="rest-rating"><svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>4.8</span>
+                        </div>
+                        <p class="rest-info"><svg class="icon"><use href="images/sprite.svg#i-map-pin"></use></svg>Furmanov St 187 · ₸</p>
+                        <button class="rest-btn">Book a table</button>
+                    </div>
+                </div>
+                <div class="rest">
+                    <div class="rest-photo">
+                        <img src="images/food/rest-ocean-bay.jpg" alt="Ocean Bay" width="800" height="520">
+                        <span class="rest-tag cat-seafood">
+                            <svg class="icon"><use href="images/sprite.svg#i-shrimp"></use></svg>Seafood
+                        </span>
+                        <button class="rest-like" aria-label="Add Ocean Bay to favourites">
+                            <svg class="icon"><use href="images/sprite.svg#i-heart"></use></svg>
+                        </button>
+                    </div>
+                    <div class="rest-body">
+                        <div class="rest-top">
+                            <h3>Ocean Bay</h3>
+                            <span class="rest-rating">
+                                <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>4.7
+                            </span>
+                        </div>
+                        <p class="rest-info"><svg class="icon"><use href="images/sprite.svg#i-map-pin"></use></svg>Al-Farabi Ave 77/8 · ₸₸₸ · 
+                            <span class="rest-save">
+                                <svg class="icon"><use href="images/sprite.svg#i-sprout"></use></svg>Save food
+                            </span></p>
+                        <button class="rest-btn">Book a table</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="partners-block" id="partners">
+            <div class="partners-left">
+                <p class="partners-label">FOR RESTAURANTS</p>
+                <h2 class="partners-title">Grow your restaurant with Fresh&amp;Go</h2>
+                <p class="partners-text">Keep your own name and brand - we bring you guests. No building, no rent: we are a pure digital platform.</p>
+                <div class="partner-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">+30%</div>
+                        <div class="partners-text">more bookings on weekdays</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">0 ₸</div>
+                        <div class="partners-text">to join, pay only commission on orders</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">−40%</div>
+                        <div class="partners-text">food waste with Save food</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="partners-right">
+                <form class="partner-form" action="#" method="post">
+                    <h3 class="partner-form__title">Become a partner</h3>
+                    <div class="partner-form__field">
+                        <label for="p-name">Restaurant name</label>
+                        <input id="p-name" name="restaurant" type="text" placeholder="e.g. Pasta La Vista" autocomplete="organization" required>
+                    </div>
+                    <div class="partner-form__field">
+                        <label for="p-phone">Phone</label>
+                        <input id="p-phone" name="phone" type="tel" placeholder="+7 (7__) ___ __ __" autocomplete="tel" required>
+                    </div>
+                    <div class="partner-form__field">
+                        <label for="p-cuisine">Cuisine</label>
+                        <select id="p-cuisine" name="cuisine" required>
+                            <option value="" selected disabled>Choose…</option>
+                            <option>Seafood</option>
+                            <option>Asian</option>
+                            <option>Italian</option>
+                            <option>Steakhouse</option>
+                            <option>Kazakh</option>
+                            <option>Healthy</option>
+                            <option>Pizza</option>
+                            <option>Fast food</option>
+                            <option>Vegan</option>
+                            <option>Coffee</option>
+                            <option>Desserts</option>
+                            <option>Breakfast</option>
+                        </select>
+                    </div>
+                    <button class="partner-form__btn" type="submit">Send request</button>
+                    <p class="partner-form__note">We will call you back within 24 hours.</p>
+                </form>
+            </div>
+        </section>
+
+        <section class="reviews" id="reviews">
+            <p class="section-label">REVIEWS</p>
+            <h2 class="section-title">What our guests say</h2>
+            <div class="review-cards">
+                <div class="review-card">
+                    <div class="review-stars" role="img" aria-label="5 out of 5">
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                    </div>
+                    <div class="review-text">Ordered from home, arrived - and the food was already on the table. Lunch break saved!</div>
+                    <div class="author">
+                        <div class="avatar">A</div>
+                        <span>Aigerim, student</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars" role="img" aria-label="5 out of 5">
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                    </div>
+                    <div class="review-text">Save food is my favourite. Sushi for half price in the evening and zero waste.</div>
+                    <div class="author">
+                        <div class="avatar">D</div>
+                        <span>Daniyar, designer</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars" role="img" aria-label="5 out of 5">
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                        <svg class="icon icon--fill"><use href="images/sprite.svg#i-star"></use></svg>
+                    </div>
+                    <div class="review-text">“Paying in the app is so easy. We split the bill between four friends in seconds.”</div>
+                    <div class="author">
+                        <div class="avatar">M</div>
+                        <span>Madina, marketer</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="team" id="team">
+            <p class="section-label">OUR TEAM</p>
+            <h2 class="section-title">The people behind Fresh&amp;Go</h2>
+            <div class="team-cards">
+                <div class="member">
+                    <img class="member-circle" src="images/team/domna.jpg" width="533" height="400" alt="Domna">
+                    <h3 class="member-name">Domna</h3>
+                    <p class="member-role">Brand &amp; project management</p>
+                </div>
+                <div class="member">
+                    <img class="member-circle" src="images/team/elaman.jpg" width="399" height="535" alt="Elaman">
+                    <h3 class="member-name">Elaman</h3>
+                    <p class="member-role">Data, surveys &amp; database</p>
+                </div>
+                <div class="member">
+                    <img class="member-circle" src="images/team/tami.jpg" width="399" height="535" alt="Tami">
+                    <h3 class="member-name">Tami</h3>
+                    <p class="member-role">UI/UX design &amp; web</p>
+                </div>
+                <div class="member">
+                    <img class="member-circle" src="images/team/aslan.jpg" width="400" height="534" alt="Aslan">
+                    <h3 class="member-name">Aslan</h3>
+                    <p class="member-role">UI/UX design &amp; web</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="download" id="download">
+            <div class="download-text">
+                <h2 class="download-title">Hungry? Your table is waiting.</h2>
+                <p class="download-subtitle">Download Fresh&amp;Go and get −20% on your first pre-order.</p>
+            </div>
+            <div class="store-buttons">
+                <a class="store-btn" href="#">
+                    <svg class="icon icon--brand"><use href="images/sprite.svg#i-apple"></use></svg> 
+                    <span> 
+                        <span class="store-btn__small">Download on the</span> 
+                        <span class="store-btn__big">App Store</span> 
+                    </span>
+                </a>
+                <a class="store-btn" href="#">
+                    <svg class="icon icon--brand"><use href="images/sprite.svg#i-google-play"></use></svg> 
+                    <span> 
+                        <span class="store-btn__small">Get it on</span> 
+                        <span class="store-btn__big">Google Play</span> 
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        Fresh<span>&amp;</span>Go
+                    </div>
+                    <p>All Almaty restaurants in one app.<br>IITU ICT startup project, 2026.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <a href="#how">How it works</a>
+                    <a href="#save-food">Save food</a>
+                    <a href="#restaurants">Map</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#partners">For restaurants</a>
+                    <a href="#team">Team</a>
+                    <a href="#reviews">Reviews</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <a href="mailto:hello@freshgo.kz">hello@freshgo.kz</a>
+                    <span>Almaty, Kazakhstan</span>
+                </div>
+            </div>
+            <!-- sources -->
+            <div class="footer-bottom">
+                <span>© 2026 Fresh&amp;Go. Student project.</span> 
+                <span>Photos: Unsplash</span>
+            </div>
+        </footer>
+    </body>
+</html>
